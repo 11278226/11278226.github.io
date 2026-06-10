@@ -23,7 +23,7 @@
 #
 # Format: <ad system domain>, <publisher account id>, <relationship>, <certification authority id>
 
-google.com, pub-REPLACE_WITH_YOUR_ADMOB_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
+google.com, pub-7999522170274307, DIRECT, f08c47fec0942fa0
 
 # Add additional lines per ad network if you integrate more later, e.g. Meta Audience
 # Network or Unity Ads. Each network's console tells you the line to add.
