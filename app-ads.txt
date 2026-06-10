@@ -1,0 +1,29 @@
+# app-ads.txt
+#
+# IAB Tech Lab spec: https://iabtechlab.com/ads-txt/
+#
+# This file declares which ad networks are authorized to sell inventory for this app.
+# Host it at the developer URL listed in the Play Store / App Store listing, at the
+# path /app-ads.txt — for example:
+#
+#   https://yourdomain.tld/app-ads.txt
+#
+# AdMob will crawl it. Without it, programmatic demand from major DSPs is throttled.
+#
+# How to set up:
+#   1. In Google Play Console → App content → Developer page → set your website URL.
+#   2. In App Store Connect → App Information → Marketing URL (or Support URL) → set
+#      the SAME website URL.
+#   3. In AdMob console → Apps → app-ads.txt tab → AdMob prints the exact line(s)
+#      you need. Copy them in below, replacing the placeholder publisher ID.
+#   4. Upload this file to the root of your developer website.
+#   5. Verify at https://yourdomain.tld/app-ads.txt resolves with content-type text/plain.
+#   6. Back in AdMob → app-ads.txt tab, click "Check status" — takes up to 24h to
+#      verify after upload.
+#
+# Format: <ad system domain>, <publisher account id>, <relationship>, <certification authority id>
+
+google.com, pub-REPLACE_WITH_YOUR_ADMOB_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
+
+# Add additional lines per ad network if you integrate more later, e.g. Meta Audience
+# Network or Unity Ads. Each network's console tells you the line to add.
